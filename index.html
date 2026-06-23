@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DEZIGN ARENA - Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="profile">
+          <img src="https://i.pravatar.cc/80?img=8" alt="Admin">
+          <h3>Admin Panel</h3>
+          <p>DEZIGN ARENA</p>
+        </div>
+        <button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active"><i class="fas fa-home"></i> <span>Dashboard</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-chart-bar"></i> <span>Analytics</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-calendar"></i> <span>Calendar</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-inbox"></i> <span>Orders <span class="badge">7</span></span></a>
+        <a href="#" class="nav-item"><i class="fas fa-tasks"></i> <span>Tasks <span class="badge green">3</span></span></a>
+        <a href="#" class="nav-item"><i class="fas fa-user"></i> <span>Profile</span></a>
+        <a href="#" class="nav-item"><i class="fas fa-cog"></i> <span>Settings</span></a>
+      </nav>
+
+      <button class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></button>
+        <h1>Dashboard</h1>
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+          <i class="fas fa-search"></i>
+        </div>
+      </header>
+
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card blue">
+          <div class="stat-icon"><i class="fas fa-dollar-sign"></i></div>
+          <div class="stat-info">
+            <p>This Month Revenue</p>
+            <h3>$24,580</h3>
+          </div>
+        </div>
+
+        <div class="stat-card yellow">
+          <div class="stat-icon"><i class="fas fa-eye"></i></div>
+          <div class="stat-info">
+            <p>SVM Units Sold</p>
+            <h3>1,247</h3>
+          </div>
+        </div>
+
+        <div class="stat-card green">
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-info">
+            <p>Active Clients</p>
+            <h3>892</h3>
+          </div>
+        </div>
+
+        <div class="stat-card orange">
+          <div class="stat-icon"><i class="fas fa-share-alt"></i></div>
+          <div class="stat-info">
+            <p>Support Tickets</p>
+            <h3>34</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts + Calendar Row -->
+      <div class="content-grid">
+        <div class="chart-card">
+          <h3>Sales Overview</h3>
+          <div class="chart-placeholder">
+            <div class="bar" style="height: 40%"></div>
+            <div class="bar" style="height: 70%"></div>
+            <div class="bar" style="height: 55%"></div>
+            <div class="bar" style="height: 90%"></div>
+            <div class="bar" style="height: 65%"></div>
+            <div class="bar" style="height: 80%"></div>
+          </div>
+        </div>
+
+        <div class="calendar-card">
+          <div class="calendar-header">
+            <button><i class="fas fa-chevron-left"></i></button>
+            <h3>November 2026</h3>
+            <button><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <div class="calendar-grid">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+            <span>1</span><span>2</span><span>3</span><span>4</span><span class="active">5</span><span>6</span><span>7</span>
+            <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recent Orders Table -->
+      <div class="table-card">
+        <div class="table-header">
+          <h3>Recent Orders</h3>
+          <input type="text" placeholder="Search order...">
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Client</th>
+              <th>Order ID</th>
+              <th>Product</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Al-Shifa Hospital</td>
+              <td>#DA-1029</td>
+              <td>Ventilator Tester</td>
+              <td><span class="status completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>MediTech Co.</td>
+              <td>#DA-1028</td>
+              <td>SVM v2.0</td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Vision Care</td>
+              <td>#DA-1027</td>
+              <td>Night Vision 300m</td>
+              <td><span class="status completed">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
